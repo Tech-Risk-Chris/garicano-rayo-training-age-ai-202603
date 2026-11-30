@@ -1,13 +1,3 @@
 # CareerViability
 
-## GitHub configuration
-
-To set up your new GitHub repository, follow these steps:
-
-* Under your repository name, click **Settings**.
-* In the **Actions** section of the sidebar, click "General".
-* Check the box **Allow GitHub Actions to create and approve pull requests**.
-* Click the **Pages** section of the settings sidebar.
-* In the **Source** dropdown menu, select "GitHub Actions".
-
-After following the steps above, you can remove this section from the README file.
+Lean4 Formalization of the central result of L. Garicano and L. Rayo, *Training in the Age of AI: A Theory of Career Viability*, CEPR Discussion Paper DP20634 (v. 2), March 2026.
